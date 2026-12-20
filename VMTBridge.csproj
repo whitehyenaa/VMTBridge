@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>9</LangVersion>
+    <AssemblyName>VMTBridge</AssemblyName>
+    <GameDir Condition="'$(GameDir)' == ''">D:\BSManager\BSInstances\1.40.8</GameDir>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="manifest.json" LogicalName="VMTBridge.manifest.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="IPA.Loader"><HintPath>$(GameDir)\Beat Saber_Data\Managed\IPA.Loader.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(GameDir)\Beat Saber_Data\Managed\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameDir)\Beat Saber_Data\Managed\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Unity.InputSystem"><HintPath>$(GameDir)\Beat Saber_Data\Managed\Unity.InputSystem.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="OpenXRTrackerProfiles"><HintPath>$(GameDir)\Plugins\OpenXRTrackerProfiles.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="OpenVR"><HintPath>$(GameDir)\Libs\OpenVR.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
